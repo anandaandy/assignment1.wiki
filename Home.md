@@ -1,0 +1,16 @@
+Welcome to the assignment1 wiki!
+1. Say True or False for the below statements:
+
+• Prescriptive Analytics used to predict the future outcomes? 
+False
+• Base R packages installed automatically?
+True
+
+
+2)
+recycling vector
+
+the number is added repeatedly until the last digit.
+
+> c(1,2,3,4,5,6) + c(1,3)
+[1] 2 5 4 7 6 9
